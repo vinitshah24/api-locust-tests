@@ -1,0 +1,67 @@
+{
+    "host": "http://localhost:5000",
+    "api_base_path": "/api",
+    "test_users": [
+        {
+            "username": "testuser",
+            "password": "testpassword123"
+        },
+        {
+            "username": "admin",
+            "password": "admin123"
+        }
+    ],
+    "product_payloads": [
+        {
+            "name": "Gaming Laptop",
+            "description": "High-performance gaming laptop with RTX 4090",
+            "price": 2499.99,
+            "quantity": 5
+        },
+        {
+            "name": "Wireless Headphones",
+            "description": "Noise-cancelling wireless headphones with 30h battery",
+            "price": 299.99,
+            "quantity": 20
+        },
+        {
+            "name": "USB-C Hub",
+            "description": "7-in-1 USB-C hub with multiple ports",
+            "price": 49.99,
+            "quantity": 50
+        },
+        {
+            "name": "4K Monitor",
+            "description": "32-inch 4K monitor with 144Hz refresh rate",
+            "price": 799.99,
+            "quantity": 10
+        },
+        {
+            "name": "Mechanical Keyboard",
+            "description": "RGB mechanical keyboard with hot-swap switches",
+            "price": 169.99,
+            "quantity": 15
+        }
+    ],
+    "product_update_payloads": [
+        {
+            "price": 2299.99,
+            "quantity": 3
+        },
+        {
+            "name": "Updated Product Name",
+            "price": 199.99
+        },
+        {
+            "description": "Updated description for the product"
+        },
+        {
+            "quantity": 100
+        }
+    ],
+    "think_time_range": [
+        1,
+        5
+    ],
+    "request_timeout": 30
+}

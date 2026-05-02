@@ -1,0 +1,6 @@
+Method,Name,Error,Occurrences
+POST,/api/auth/login,"ConnectionRefusedError(10061, '[WinError 10061] No connection could be made because the target machine actively refused it.')",100
+GET,/api/products?skip=[int]&limit=[int],"ConnectionRefusedError(10061, '[WinError 10061] No connection could be made because the target machine actively refused it.')",279
+POST,/api/auth/register [POST],"ConnectionRefusedError(10061, '[WinError 10061] No connection could be made because the target machine actively refused it.')",41
+GET,/api/health,"ConnectionRefusedError(10061, '[WinError 10061] No connection could be made because the target machine actively refused it.')",20
+POST,/api/products [POST],"ConnectionRefusedError(10061, '[WinError 10061] No connection could be made because the target machine actively refused it.')",207

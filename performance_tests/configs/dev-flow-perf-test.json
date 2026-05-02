@@ -1,0 +1,24 @@
+{
+    "host": "http://localhost:5000",
+    "api_base_path": "/api",
+    "default_user": {
+        "username": "admin",
+        "password": "admin"
+    },
+    "csv_data_file": "configs/test_data.csv",
+    "test_users": [
+        {
+            "username": "testuser",
+            "password": "testpassword123"
+        },
+        {
+            "username": "admin",
+            "password": "admin123"
+        }
+    ],
+    "think_time_range": [
+        1,
+        5
+    ],
+    "request_timeout": 30
+}
